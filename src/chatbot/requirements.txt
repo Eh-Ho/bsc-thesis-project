@@ -1,0 +1,10 @@
+streamlit
+torch
+numpy
+scikit-learn
+elasticsearch
+rank_bm25
+hazm
+pandas
+tqdm
+langchain_community

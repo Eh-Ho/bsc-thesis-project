@@ -1,0 +1,34 @@
+# Python Bytecode
+__pycache__/
+*.pyc
+
+# Jupyter Checkpoints
+.ipynb_checkpoints/
+
+# Mac system files
+.DS_Store
+__MACOSX/
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# --- Project Specific Ignores ---
+
+# 1. Security: Ignore the real config with passwords
+src/chatbot/config.py
+
+# 2. Large Data Files
+raw data/
+pre_processed data/
+
+# 3. Large Model Artifacts (Embeddings & Weights)
+embeddings/
+sgns/*.pth
+sgns/*.pkl
